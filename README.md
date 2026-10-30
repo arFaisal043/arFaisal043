@@ -12,7 +12,7 @@
     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=arfaisal463@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/abdur-rahman-faisal" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="Linkedin" height="30" width="40" /></a>
     <a href="https://github.com/arFaisal043" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="Github" height="30" width="40" /></a>
-    <a href="https://x.com/YOUR_USERNAME" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" alt="X" height="30" width="40" /></a>
+    <a href="https://x.com/arfaisal463" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" alt="X" height="30" width="40" /></a>
 </div>
 <!--
 [![Email](https://img.shields.io/badge/Email-arfaisal463%40gmail.com-red?style=flat&logo=gmail)](mailto:arfaisal463@gmail.com)
