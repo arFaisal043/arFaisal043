@@ -30,7 +30,7 @@
 [![Languages](https://skillicons.dev/icons?i=c,cpp,javascript,typescript,python,java,postgres,mysql,mongodb,redis)](https://github.com/arFaisal043)
 
 #### **Frameworks**  
-[![Languages](https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,vite,prisma)](https://github.com/arFaisal043)
+[![Languages](https://skillicons.dev/icons?i=nodejs,express,fastapi,react,nextjs,tailwind,vite,prisma)](https://github.com/arFaisal043)
 
 #### **Tools & Technology**  
 [![Languages](https://skillicons.dev/icons?i=git,github,linux,docker,postman,bash)](https://github.com/arFaisal043)
